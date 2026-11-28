@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; max-width: 760px; margin: 30px auto; padding: 0 16px; }
+label { display: block; margin-top: 12px; }
+input, textarea, select, button { padding: 6px; margin: 5px 4px 5px 0; }
+button { cursor: pointer; }
+p { min-height: 18px; }
+#tarjeta { background: lightblue; padding: 20px; border: 1px solid gray; }

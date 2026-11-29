@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de registro con validación</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="../index.html">Volver al índice</a>
+  <h1>11. Formulario de registro con validación</h1>
+  <form id="registro" novalidate>
+  <label for="nombre">Nombre:</label>
+  <input id="nombre">
+  <p class="error" id="error-nombre">
+  </p>
+  <label for="correo">Correo:</label>
+  <input id="correo" type="email">
+  <p class="error" id="error-correo">
+  </p>
+  <label for="edad">Edad:</label>
+  <input id="edad" type="number" step="1">
+  <p class="error" id="error-edad">
+  </p>
+  <button>Registrarme</button>
+  </form>
+  <p id="resultado">
+  </p>
+</body>
+</html>

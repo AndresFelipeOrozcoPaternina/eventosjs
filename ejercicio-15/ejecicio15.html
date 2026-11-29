@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de tareas con estado</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="../index.html">Volver al indice</a>
+  <h1>15. Gestor de tareas con estado</h1>
+  <label for="tarea">Tarea:</label>
+  <input id="tarea">
+  <label for="prioridad">Prioridad:</label>
+  <select id="prioridad">
+  <option>Baja</option>
+  <option>Media</option>
+  <option>Alta</option>
+  </select>
+  <button id="agregar">Agregar tarea</button>
+  <p id="aviso">
+  </p>
+  <label for="filtro">Mostrar:</label>
+  <select id="filtro">
+  <option value="todas">Todas</option>
+  <option value="pendientes">Pendientes</option>
+  <option value="completadas">Completadas</option>
+  </select>
+  <p>Tareas pendientes: <span id="pendientes">0</span>
+  </p>
+  <p id="ayuda">
+  </p>
+  <ul id="lista">
+  </ul>
+</body>
+</html>
